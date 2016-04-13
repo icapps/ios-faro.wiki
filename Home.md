@@ -8,4 +8,4 @@ If this sounds interesting to you don't hesitate to contribute! Would be awesome
 
 # Experience Principles
 
-AirRivet was started with a architectural goal. Nothing fancy just some principles we try out (for fun mostly :)). We hope these principles will enhance the usability of AirRivet. So go ahead and explore our [Experience Principles](https://github.com/icapps/ios-air-rivet/wiki/Experience-Principles)and let them inspire you!
+AirRivet was started with a architectural goal. Nothing fancy just some principles we try out (for fun mostly :)). We hope these principles will enhance the usability of AirRivet. So go ahead and explore our [Experience Principles](https://github.com/icapps/ios-air-rivet/wiki/Experience-Principles) and let them inspire you! 
