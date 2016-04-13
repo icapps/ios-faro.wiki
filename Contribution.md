@@ -9,7 +9,8 @@ Deployment to [cocoapods](https://cocoapods.org) is done from the master branch 
 
 If you are the project owner do the following:
 
-1. In [AirRivet.podspec](https://github.com/icapps/ios-air-rivet/blob/master/AirRivet.podspec) update the `s.version = "0.0.X` 
+1. Checkout branch develop and in [AirRivet.podspec](https://github.com/icapps/ios-air-rivet/blob/master/AirRivet.podspec) update the `s.version = "0.0.X` 
+2. Commit with message `version 0.0.X`
 2. Merge develop into master
 3. Create tag with version number ex. `0.0.x` 
 4. Run `pod lib lint` int project root folder
