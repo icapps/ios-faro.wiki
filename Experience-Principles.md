@@ -8,7 +8,16 @@ Lets first start with the sketching the problem and then listing our principles.
 # Principle list
 
 ## Typely transforming 
-1. The type of the object you want to instantiate with data 
+1. The type of the object you want to instantiate with data knows how to do that
+2. All objects in AirRivet adjust there behaviour according to the type they want to serve.
+
+## Type tasks
+A type should handle the following taks
+1. Transform any kind of data to its variables
+2. Handle data format specific errors and *delegate* if it cannot handle the errors 
+3. Provide a viewModel for specific ViewControllers to presents the Type's data. 
+    * In iOS this would be a viewModel for a `UITableViewcontroller` or `UICollectionView`, or ...
+
 ## Stylish coding
 1. Avoid inheritance where possible
 2. Use protocols/interfaces (or whatever you call a file that describes behaviour but does not implement) as much as possible
