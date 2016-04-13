@@ -1,4 +1,4 @@
-We adhere to some principles to write the code that will hopefully will be a delight to use in the future :).
+We like to have some principles to write code that will be a delight to use in the future :).
 
 Lets first start with the sketching the problem and then listing our principles.
 
@@ -36,6 +36,8 @@ Lets first start with the sketching the problem and then listing our principles.
 
     Created with Monodraw
 ```
+
+Above you can see how an object gets instantiated from data that is stored in the cloud. We want all the information to instate and object with data (local or from the cloud) in its Type.
 
 # Principle list
 
