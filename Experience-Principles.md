@@ -47,6 +47,7 @@ Above you can see how an object gets instantiated from data that is stored in th
 
 ## Type tasks
 A type should handle the following taks
+
 1. Transform any kind of data to its variables
 2. Handle data format specific errors and *delegate* if it cannot handle the errors 
 3. Provide a viewModel for specific ViewControllers to presents the Type's data. 
