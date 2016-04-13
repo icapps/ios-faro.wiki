@@ -3,6 +3,38 @@ We adhere to some principles to write the code that will hopefully will be a del
 Lets first start with the sketching the problem and then listing our principles.
 
 ```
+                             ****
+                           ***  ****
+                      ******     * *
+                      *           **
+                 *******          ** ***   *  ***
+               **                               **
+               **                                 *
+               ***                           * ** **
+               *                        *****    ***
+                *****                ****
+                    ***         *** *
+                       *******▲***
+                              │
+                    ┌ ─ ─ ─ ─ ┼ ─ ─ ─ ─ ─ ┐
+                              ▼
+    ┌──────────────┐│  ┌──────────────┐   │┌──────────────┐
+    │     ...      │   │     JSON     │    │     ...      │
+    └──────────────┘│  └──────▲───────┘   │└──────────────┘
+                              │
+                    │         │           │
+                       ┌──────▼───────┐
+                    │  │   Adaptor    │   │
+                       └──────▲───────┘
+                    │         │           │
+                              │
+                    │  ┌──────▼───────┐   │         ┌──────────────┐
+                       │    Object    │   ────────▶ │     Type     │
+                    │  └──────────────┘   │         └──────────────┘
+
+                    └ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ┘
+
+    Created with Monodraw
 ```
 
 # Principle list
