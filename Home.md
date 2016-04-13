@@ -1,1 +1,7 @@
 Welcome to the ios-air-rivet wiki!
+
+We intent to create a service layer that is familiar and monkey prove. The goal is to create a reusable framework that has a similar setup across projects so you can find your way around the code easily.
+
+In your app you use the framework to get data for your applications. Inside the framework different components are used to handle your requests. These components inside the framework can changes over time but the interface to your app should stay the same.
+
+If this sounds interesting to you don't hesitate to contribute! Would be awesome if you followed the [3 step contribution guidelines](https://github.com/icapps/ios-air-rivet/wiki/Contribution). 
