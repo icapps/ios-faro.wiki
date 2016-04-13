@@ -3,7 +3,7 @@
 3. When done create a pull request to merge features to develop branch.
 4. Enjoy!
 
-# Deploy to cocoa pods 
+# Deploy to cocoapods 
 
 Deployment to [cocoapods](https://cocoapods.org) is done from the master branch and by the project owner. 
 
