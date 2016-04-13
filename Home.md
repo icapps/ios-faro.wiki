@@ -1,5 +1,4 @@
-Welcome to the ios-air-rivet wiki!
-
+# Welcome
 We intent to create a service layer that is familiar and monkey prove. The goal is to create a reusable framework that has a similar setup across projects so you can find your way around the code easily.
 
 In your app you use the framework to get data for your applications. Inside the framework different components are used to handle your requests. These components inside the framework can changes over time but the interface to your app should stay the same.
@@ -9,4 +8,4 @@ If this sounds interesting to you don't hesitate to contribute! Would be awesome
 
 # Experience Principles
 
-AirRivet was started with a architectural goal. Nothing fancy just some principles we try out (for fun mostly :)). We hope these principles will enhance the usability of AirRivet. So go ahead and explore our [Experience Principles]()and let them inspire you!
+AirRivet was started with a architectural goal. Nothing fancy just some principles we try out (for fun mostly :)). We hope these principles will enhance the usability of AirRivet. So go ahead and explore our [Experience Principles](https://github.com/icapps/ios-air-rivet/wiki/Experience-Principles)and let them inspire you!
