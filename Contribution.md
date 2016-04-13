@@ -9,9 +9,10 @@ Deployment to [cocoapods](https://cocoapods.org) is done from the master branch 
 
 If you are the project owner do the following:
 
-1. Merge develop into master
-2. Create tag with version number ex. `0.0.x`
-3. Run `pod lib lint` int project root folder
-4. push to master with all tags
-5. Run `pod trunk push AirRivet.podspec` in project root folder
-6. Enjoy! 
+1. In AirRivet.podspec update the `s.version = "0.0.X` 
+2. Merge develop into master
+3. Create tag with version number ex. `0.0.x` 
+4. Run `pod lib lint` int project root folder
+5. push to master with all tags
+6. Run `pod trunk push AirRivet.podspec` in project root folder
+7. Enjoy! 
