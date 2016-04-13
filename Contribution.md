@@ -17,3 +17,5 @@ If you are the project owner do the following:
 5. push to master with all tags
 6. Run `pod trunk push AirRivet.podspec` in project root folder
 7. Enjoy! 
+
+An [issue](https://github.com/icapps/ios-air-rivet/issues/12) was created to automate this with fastlane.
