@@ -1,6 +1,6 @@
 We like to have some principles to write code that will be a delight to use in the future :).
 
-Lets first start with the sketching the problem and then listing our principles.
+Lets first start with sketching the problem and then listing our principles.
 
 ```
                              ****
