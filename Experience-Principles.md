@@ -1,4 +1,12 @@
-We like to have some principles to write code that will be a delight to use in the future :).
+We like to have some principles to write code that will be a delight to use in the future :). So what should we talk about:
+
+* A Drawing
+* Principle list
+   * Typely transforming 
+   * Type
+   * Stylish coding
+       * Error handling
+ 
 
 Lets first start with sketching the problem and then listing our principles.
 
