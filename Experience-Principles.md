@@ -58,3 +58,13 @@ A Type should handle the following taks
 2. Use protocols/interfaces (or whatever you call a file that describes behaviour but does not implement) as much as possible
 3. Use objects that have a single task.
 4. Use composition where possible.
+5. Use Generics
+6. Use a view model if needed
+7. Error handling is done as much as possible with try catch. We have to separate between *Asynchronous* and *Synchronous* error handling
+
+### Error handling
+#### Synchronous
+Use try catch block from this. And example of a use case is a badly formatted JSON body. This should throw.
+
+### Asynchronous
+Asynchronous behaviour is handled with failure closures. We hope to move this in the future to *try catch* when Apple updates the Service stack to allow this.
