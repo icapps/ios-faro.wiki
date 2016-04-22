@@ -64,7 +64,7 @@ A Type should handle the following taks
 ## Stylish coding
 1. Avoid inheritance where possible
 2. Use protocols/interfaces (or whatever you call a file that describes behaviour but does not implement) as much as possible
-   * Take a look at the [Modelprotocols]()
+   * Take a look at the [Modelprotocols](https://github.com/icapps/ios-air-rivet/blob/develop/Pod/Classes/ModelProtocols.swift)
 3. Use objects that have a single task.
 4. Use composition where possible.
 5. Use Generics
