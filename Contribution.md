@@ -11,11 +11,12 @@ If you are the project owner do the following:
 
 1. Checkout branch develop and in [AirRivet.podspec](https://github.com/icapps/ios-air-rivet/blob/master/AirRivet.podspec) update the `s.version = "0.0.X` 
 2. Commit with message `version 0.0.X`
-2. Merge develop into master
-3. Create tag with version number ex. `0.0.x` 
-4. Run `pod lib lint` int project root folder
-5. push to master with all tags
-6. Run `pod trunk push AirRivet.podspec` in project root folder
-7. Enjoy! 
+3. push to develop
+4. Merge develop into master
+5. Create tag with version number ex. `0.0.x` 
+6. Run `pod lib lint` int project root folder
+7. push to master with all tags
+8. Run `pod trunk push AirRivet.podspec` in project root folder
+9. Enjoy! 
 
 An [issue](https://github.com/icapps/ios-air-rivet/issues/12) was created to automate this with fastlane.
