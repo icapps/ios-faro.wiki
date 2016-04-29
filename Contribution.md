@@ -14,7 +14,7 @@ If you are the project owner do the following:
 3. push to develop
 4. Merge develop into master
 5. Create tag with version number ex. `0.0.x` 
-6. Run `pod lib lint` int project root folder
+6. Run `pod lib lint` in project root folder
 7. push to master with all tags
 8. Run `pod trunk push AirRivet.podspec` in project root folder
 9. Enjoy! 
