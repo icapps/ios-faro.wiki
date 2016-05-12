@@ -16,4 +16,4 @@ If you are the project owner do the following:
 5. Create tag with version number ex. `x.x.x` 
 6. Push the master branch with its tag to the origin.
 
-Now relax, and let Travis CI do the rest.
+Now relax, and let [Travis CI](http://travis-ci.org/icapps/ios-air-rivet) do the rest.
