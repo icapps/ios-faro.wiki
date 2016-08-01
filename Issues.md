@@ -20,8 +20,11 @@ We use the following labels:
 * *Ready* → Put an issue on ready if you want somebody (the one you assign the issue to) to have a look on it and close it
 
 ### Use milestones
-If you don't know which milestone to use then leave it blank. Your item will be groomed by the DevOps team and assigned a milestone. I you do, Thanks!
+If you don't know which milestone to use then leave it blank. Your item will be groomed by the DevOps team and assigned a milestone. 
+If you want to add one, thanks! Use the once here:
 
 * **Dreamland** :	Put stuff in here that is not critical but that 🎈
 * **Bugfix** :	If you use Faro in a project and encounter a bug. Please put it in this milestone. We will try to fix these as soon as possible.
 * **Beta** :	Half september we have a beta release.
+
+Milestones will be added in the future.
