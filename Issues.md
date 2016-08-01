@@ -25,6 +25,6 @@ If you want to add one, thanks! Use the once here:
 
 * **Dreamland** :	Put stuff in here that is not critical but that 🎈
 * **Bugfix** :	If you use Faro in a project and encounter a bug. Please put it in this milestone. We will try to fix these as soon as possible.
-* **Beta** :	Half september we have a beta release.
+* **Beta** :	The next upcoming release.
 
 Milestones will be added in the future.
