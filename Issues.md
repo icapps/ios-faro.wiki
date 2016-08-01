@@ -5,7 +5,7 @@ All of our components are on github so everybody can join and contribute. We con
 
 Before you start a branch create or search for the issue you will be working on and use the numbers in the feature branch. name the branch *feature/#1#4...* and create PR (Pull Request) when done.
 
-## Log a new issue
+## New issue
 
 1. Search for keywords on existing issues. If found like it by adding a reaction or comment. (This will make it go up in priority)
 2. Add your issue without a milestone or anything but a good description
