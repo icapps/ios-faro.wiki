@@ -17,5 +17,5 @@ If you are the project owner do the following:
 5. Merge the develop branch into the master branch.
 6. Create tag with version number ex. `x.x.x` 
 7. Push the master branch with its tag to the origin.
-
-Now relax, and let _Buddybuild CI_ do the rest.
+8. Now relax, and let _Buddybuild CI_ do some checks
+9. If checks success run `pod trunk push Faro.podspec` on `master`
