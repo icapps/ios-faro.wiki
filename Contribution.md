@@ -10,8 +10,9 @@ Deployment to [cocoapods](https://cocoapods.org) is done from the master branch 
 
 If you are the project owner do the following:
 
-1.
-2.  Checkout branch develop and in [Faro.podspec](https://github.com/icapps/ios-air-rivet/blob/master/Faro.podspec) update the `s.version = 'x.x.x'` 
+1. Run `jazzy` on develop
+2. Commit with version `x.x.x` update
+2. Checkout branch develop and in [Faro.podspec](https://github.com/icapps/ios-air-rivet/blob/master/Faro.podspec) update the `s.version = 'x.x.x'` 
 2. Commit the version change with message `Version bump to x.x.x`
 3. Update the changelog with the new version number and commit the changelog.
 4. Push to develop.
