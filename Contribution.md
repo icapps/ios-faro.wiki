@@ -10,14 +10,13 @@ Deployment to [cocoapods](https://cocoapods.org) is done from the master branch 
 
 If you are the project owner do the following:
 
-1. Run `jazzy` on develop
-2. Commit with version `x.x.x` update
+1. Commit with version `x.x.x` update
 2. Checkout branch develop and in [Faro.podspec](https://github.com/icapps/ios-air-rivet/blob/master/Faro.podspec) update the `s.version = 'x.x.x'` 
-2. Commit the version change with message `Version bump to x.x.x`
-3. Update the changelog with the new version number and commit the changelog.
-4. Push to develop.
-5. Merge the develop branch into the master branch.
-6. Create tag with version number ex. `x.x.x` 
-7. Push the master branch with its tag to the origin.
-8. Now relax, and let _Buddybuild CI_ do some checks
-9. If checks success run `pod trunk push Faro.podspec` on `master`
+3. Commit the version change with message `Version bump to x.x.x`
+4. Update the changelog with the new version number and commit the changelog.
+5. Push to develop.
+6. Merge the develop branch into the master branch.
+7. Create tag with version number ex. `x.x.x` 
+8. Push the master branch with its tag to the origin.
+9. Now relax, and let _Buddybuild CI_ do some checks
+10. If checks success run `pod trunk push Faro.podspec` on `master`
